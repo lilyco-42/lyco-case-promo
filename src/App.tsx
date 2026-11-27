@@ -66,7 +66,7 @@ function Hero() {
           把他遇到的报错，和我们一步步解决的过程，完整放给你看。
         </p>
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-          <a href="#video"><Button size="lg">看 36 秒案例视频</Button></a>
+          <a href="#video"><Button size="lg">看 45 秒案例视频</Button></a>
           <a href="#how"><Button size="lg" variant="outline">看解决过程</Button></a>
         </div>
         <div className="mt-10 flex items-center justify-center gap-6 text-sm text-white/40">
@@ -135,7 +135,7 @@ function Video() {
   const [played, setPlayed] = useState(false);
   return (
     <section id="video" className="mx-auto max-w-6xl px-6 py-20">
-      <Badge>36 秒案例视频</Badge>
+      <Badge>45 秒案例视频</Badge>
       <h2 className="mt-4 text-3xl font-bold md:text-4xl">问题 → 诊断 → 解决，一镜到底</h2>
       <div className="mt-10 aspect-video w-full overflow-hidden rounded-2xl border border-white/10 bg-black shadow-2xl">
         {played ? (

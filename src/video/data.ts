@@ -1,7 +1,7 @@
 export const FPS = 30;
 export const WIDTH = 1920;
 export const HEIGHT = 1080;
-export const DURATION_SEC = 36;
+export const DURATION_SEC = 45;
 
 export const timeline = [
   { start: 0, end: 180, kind: "hook" },

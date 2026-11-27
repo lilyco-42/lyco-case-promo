@@ -7,7 +7,7 @@
 ## 这是什么（What）
 
 - `src/App.tsx`：shadcn/ui 风格落地页，按 **what / why / how** 三段讲清案例，内嵌视频。
-- `src/video/`：Remotion 视频源码，36 秒 1080p，把「客户问题 → 诊断 → 解决 → 引流」做成一镜到底。
+- `src/video/`：Remotion 视频源码，45 秒 1080p，把「客户问题 → 诊断 → 解决 → 引流」做成一镜到底。
 - `public/assets/`：5 张真实报错截图（Codex taking longer than usual、chatgpt.com:443、GPT 模型选择等）。
 
 ## 为什么这么做（Why）
@@ -39,7 +39,7 @@ npm run video:still    # 生成封面 poster.png
 
 - Remotion 4 + React 19 + TypeScript
 - Vite 6 + Tailwind CSS 4 + shadcn/ui 风格组件（Card / Button / Badge）
-- 视频构成：开场钩子（3s）→ 3 张真实报错截图（16s）→ 诊断过程（2s）→ 4 步解决（16s）→ CTA（9s）
+- 视频构成（45s / 1350 帧）：开场钩子（6s）→ 3 张真实报错截图（16s）→ 诊断过程（2s）→ 4 步解决（16s）→ 引流 CTA（5s，含 GitHub 与技术咨询）
 - 客户聊天原文导出见 `docs/聊天记录-啵啵捏.txt`（脱敏节选）
 
 ## 许可与隐私
