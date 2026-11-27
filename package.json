@@ -1,0 +1,38 @@
+{
+  "name": "lyco-case-promo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "真实客户案例引流：Codex 响应缓慢问题 → 我们的解决过程（Remotion 视频 + shadcn/ui 落地页）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "video:studio": "remotion studio src/video/index.tsx",
+    "video:render": "remotion render src/video/index.tsx CasePromo out/case-promo.mp4",
+    "video:still": "remotion still src/video/index.tsx CasePromo out/poster.png --frame=120"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "tailwind-merge": "^3.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.2.0"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/lilyco-42/lyco-case-promo"
+}
